@@ -231,3 +231,12 @@ In your regular shell, if you end a command with `&`, it runs in the background.
 
 #### 7. Job control
 TODO
+
+---
+
+Original repository
+
+This project is originally from https://github.com/kamalmarhubi/shell-workshop.
+I am using this repository as a personal project to learn the capabilities of GitHub Copilot.
+
+---
